@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: oklch(0.18 0.06 145);
+  --bg-secondary: oklch(0.24 0.05 145);
+  --bg-surface: oklch(0.22 0.055 145);
+  --bg-light: oklch(0.92 0.02 80);
+  --text-primary: oklch(0.94 0.02 80);
+  --text-secondary: oklch(0.78 0.03 80);
+  --text-dark: oklch(0.18 0.06 145);
+  --accent: oklch(0.65 0.14 55);
+  --accent-dark: oklch(0.52 0.12 55);
+  --border: oklch(0.32 0.05 145);
+}
+
+@theme inline {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-light: var(--bg-light);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-dark: var(--text-dark);
+  --color-accent: var(--accent);
+  --color-accent-dark: var(--accent-dark);
+  --color-border: var(--border);
+  --font-display: var(--font-anton);
+  --font-body: var(--font-hanken);
+}
+
+html {
+  background: var(--bg-primary) !important;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg-primary) !important;
+  color: var(--text-primary);
+  font-family: var(--font-hanken), sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
